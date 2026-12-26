@@ -717,6 +717,14 @@ st.markdown("""<style>
 }
 </style>""", unsafe_allow_html=True)
 
+# ---------- HP: BERANDA PENUH ----------
+st.markdown("""<style>
+@media (max-width:640px){
+.stApp .block-container:has(.st-key-home){padding:0!important}
+.stApp .block-container:has(.st-key-home)>div{gap:0!important}
+.stApp .st-key-home{width:100%!important;min-height:calc(100vh - 96px)!important;min-height:calc(100dvh - 96px)!important;justify-content:center!important}
+}
+</style>""", unsafe_allow_html=True)
 
 # ---------- FLASH SCREEN ----------
 if "splash_done" not in st.session_state:
