@@ -725,6 +725,28 @@ st.markdown("""<style>
 .stApp .st-key-home{width:100%!important;min-height:calc(100vh - 96px)!important;min-height:calc(100dvh - 96px)!important;justify-content:center!important}
 }
 </style>""", unsafe_allow_html=True)
+# ---------- HP: HEADER DIAM DI ATAS ----------
+st.markdown("""<style>
+@media (max-width:640px){
+.stApp .st-key-nav{
+    position:fixed!important;
+    top:0;
+    left:0;
+    right:0;
+    width:auto!important;
+    height:104px!important;
+    justify-content:center;
+    z-index:999999;
+}
+/* beri ruang supaya isi tidak ketutup header */
+.stApp .block-container{padding-top:116px!important}
+.stApp .block-container:has(.st-key-home){padding:104px 0 0!important}
+.stApp .st-key-home{
+    min-height:calc(100vh - 104px)!important;
+    min-height:calc(100dvh - 104px)!important;
+}
+}
+</style>""", unsafe_allow_html=True)
 
 # ---------- FLASH SCREEN ----------
 if "splash_done" not in st.session_state:
