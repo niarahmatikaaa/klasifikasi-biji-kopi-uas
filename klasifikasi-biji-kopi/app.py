@@ -698,6 +698,26 @@ box-shadow:0 8px 22px rgba(116,21,29,.10);transition:transform .2s}
 </style>""", unsafe_allow_html=True)
 
 
+# ---------- CSS KHUSUS HP ----------
+st.markdown("""<style>
+@media (max-width:640px){
+.stApp .st-key-nav{padding:8px 6px!important}
+.stApp .st-key-nav [data-testid="stHorizontalBlock"]{flex-direction:row!important;flex-wrap:wrap!important;gap:0!important;row-gap:4px!important}
+.stApp .st-key-nav [data-testid="stColumn"]{min-width:0!important;width:auto!important;flex:1 1 20%!important}
+.stApp .st-key-nav [data-testid="stColumn"]:first-child{flex:0 0 100%!important;padding-left:8px}
+.stApp .st-key-nav button{padding:4px 2px!important;min-height:36px!important}
+.stApp .st-key-nav button p{font-size:11.5px!important;white-space:normal!important;overflow:visible!important;line-height:1.25}
+.stApp .st-key-nav button *{overflow:visible!important;text-overflow:clip!important;white-space:normal!important}
+.brand b{font-size:24px}
+.stApp .st-key-home{min-height:0!important;gap:18px!important;padding:24px 12px!important}
+.stApp .hero h1{font-size:38px!important}
+.stApp .hero p{font-size:15px!important}
+.jenis{width:100%;gap:8px}
+.jenis div{padding:8px 14px}
+}
+</style>""", unsafe_allow_html=True)
+
+
 # ---------- FLASH SCREEN ----------
 if "splash_done" not in st.session_state:
     st.session_state.splash_done = True
